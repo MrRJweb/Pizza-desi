@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Pizza Desi | Authentic Indian Fusion Pizza Montreal</title>
+  <meta name="description" content="Montreal's premier Indian fusion & tandoori pizza — Butter Chicken, Chicken Tikka, Shahi Paneer. 2 locations: Jarry & Queen Mary. Order online for pickup or delivery." />
+  <meta name="theme-color" content="#0A0A0F" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pizza Desi | Authentic Indian Fusion Pizza Montreal" />
+  <meta property="og:description" content="Hand-crafted pies with tandoori spirit — the comfort of pizza meets the fire of desi cooking. 4.5★ · 990+ reviews · 3 Montréal locations." />
+  <meta property="og:image" content="https://pizzadesi.ca/wp-content/uploads/2026/04/PHOTO-2026-03-30-19-24-32-1.jpg" />
+  <meta property="og:url" content="https://pizzadesi.ca" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="icon" href="https://pizzadesi.ca/wp-content/uploads/2026/04/cropped-Pizza-Desi-LOGo-e1775098322672-270x270.png" />
+  <link rel="apple-touch-icon" href="https://pizzadesi.ca/wp-content/uploads/2026/04/cropped-Pizza-Desi-LOGo-e1775098322672-270x270.png" />
+
+  <!-- Hero pizza: start downloading immediately, before React boots -->
+  <link rel="preload" as="image" href="https://images.weserv.nl/?url=d8j0ntlcm91z4.cloudfront.net/user_3GAJJnOlMngfkgEVQDWdpB2mrmd/hf_20260710_020830_e38432ed-6b51-4630-8715-212c49b6924b.png&amp;w=900&amp;h=900&amp;fit=cover&amp;output=webp&amp;q=82" fetchpriority="high" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- LocalBusiness structured data (the app detects this and won't duplicate it) -->
+  <script type="application/ld+json" id="pd-jsonld">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      { "@type": "Restaurant", "name": "Pizza Desi — Jarry", "servesCuisine": ["Pizza","Indian","Fusion"], "priceRange": "$10–30",
+        "telephone": "(514) 800-3381", "url": "https://pizzadesi.ca",
+        "address": { "@type": "PostalAddress", "streetAddress": "958 Jarry St W", "addressLocality": "Montréal", "addressRegion": "QC", "postalCode": "H3N 1H2", "addressCountry": "CA" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.5, "reviewCount": 990 } },
+      { "@type": "Restaurant", "name": "Pizza Desi — Queen Mary", "servesCuisine": ["Pizza","Indian","Fusion"], "priceRange": "$10–30",
+        "telephone": "(514) 481-8005", "url": "https://pizzadesi.ca",
+        "address": { "@type": "PostalAddress", "streetAddress": "5335 Ch. Queen Mary", "addressLocality": "Montréal", "addressRegion": "QC", "postalCode": "H3X 2K8", "addressCountry": "CA" },
+        "aggregateRating": { "@type": "AggregateRating", "ratingValue": 4.5, "reviewCount": 990 } }
+    ]
+  }
+  </script>
+
+  <style>
+    html, body { margin: 0; background: #0A0A0F; }
+    #root:empty::before {
+      content: "PIZZA DESI";
+      position: fixed; inset: 0; display: grid; place-items: center;
+      color: #FF9E1B; font-family: 'Archivo Black', 'Arial Black', sans-serif;
+      font-size: clamp(1.4rem, 4vw, 2.4rem); letter-spacing: .3em;
+      animation: pd-pulse 1.2s ease-in-out infinite alternate;
+    }
+    @keyframes pd-pulse { to { opacity: .35; } }
+    @media (prefers-reduced-motion: reduce) { #root:empty::before { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  <noscript>
+    <div style="color:#FFF4E4;font-family:sans-serif;padding:40px;max-width:60ch;margin:auto">
+      <h1>Pizza Desi — Authentic Indian Fusion &amp; Tandoori Pizza</h1>
+      <p>This site needs JavaScript. Call us instead:</p>
+      <p>Jarry (flagship): 958 Jarry St W — (514) 800-3381<br />
+         Queen Mary: 5335 Ch. Queen Mary — (514) 481-8005</p>
+    </div>
+  </noscript>
+
+  <script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+  <!-- lucide-react's UMD build looks for React at the lowercase global `react` -->
+  <script>window.react = window.React; window["react-dom"] = window.ReactDOM;</script>
+  <script src="https://unpkg.com/lucide-react@0.436.0/dist/umd/lucide-react.min.js" crossorigin></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

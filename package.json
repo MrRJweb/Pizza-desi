@@ -1,0 +1,14 @@
+{
+  "name": "pizza-desi-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pizza Desi — Authentic Indian Fusion & Tandoori Pizza, Montréal. Award-style single-page site, deployable to GitHub Pages with zero build step.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}
